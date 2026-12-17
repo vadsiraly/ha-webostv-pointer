@@ -1,0 +1,72 @@
+move:
+  name: Move cursor
+  description: Move the LG webOS TV Magic Remote cursor by relative pixel deltas.
+  fields:
+    entity_id:
+      name: TV Entity
+      required: true
+      selector:
+        entity:
+          domain: media_player
+    dx:
+      name: Delta X
+      required: true
+      selector:
+        number:
+          min: -500
+          max: 500
+          mode: box
+    dy:
+      name: Delta Y
+      required: true
+      selector:
+        number:
+          min: -500
+          max: 500
+          mode: box
+    down:
+      name: Button Down
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 1
+          mode: box
+
+click:
+  name: Click cursor
+  description: Click at the current LG webOS TV Magic Remote cursor position.
+  fields:
+    entity_id:
+      name: TV Entity
+      required: true
+      selector:
+        entity:
+          domain: media_player
+
+scroll:
+  name: Scroll wheel
+  description: Scroll on the LG webOS TV.
+  fields:
+    entity_id:
+      name: TV Entity
+      required: true
+      selector:
+        entity:
+          domain: media_player
+    dx:
+      name: Delta X
+      default: 0
+      selector:
+        number:
+          min: -50
+          max: 50
+          mode: box
+    dy:
+      name: Delta Y
+      required: true
+      selector:
+        number:
+          min: -50
+          max: 50
+          mode: box

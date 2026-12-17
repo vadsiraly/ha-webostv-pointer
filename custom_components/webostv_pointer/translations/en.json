@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "LG webOS TV Pointer",
+        "description": "Enables low-latency Magic Remote cursor movement, clicks, and scrolling over Home Assistant's existing LG webOS TV connection."
+      }
+    },
+    "abort": {
+      "already_configured": "LG webOS TV Pointer is already configured."
+    }
+  }
+}

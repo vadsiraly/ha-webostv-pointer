@@ -1,0 +1,12 @@
+{
+  "domain": "webostv_pointer",
+  "name": "LG webOS TV Pointer",
+  "codeowners": ["@vadsiraly"],
+  "config_flow": true,
+  "dependencies": ["webostv", "websocket_api"],
+  "documentation": "https://github.com/vadsiraly/ha-webostv-pointer",
+  "integration_type": "helper",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/vadsiraly/ha-webostv-pointer/issues",
+  "version": "1.0.0"
+}
